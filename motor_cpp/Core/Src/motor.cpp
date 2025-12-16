@@ -1,5 +1,5 @@
 /*
- * lab.cpp
+ * motor.cpp
  *
  * Created on: Nov 18, 2025
  * Author: ASUS
@@ -24,7 +24,7 @@ void Motor::Baslat() {
 }
 
 // Temel Hız Fonksiyonu (-100 ile +100 arası)
-void Motor::Hiz(uint8_t hiz){
+void Motor::Hiz(int hiz){
     // 1. Sınırlandırma
     if(hiz > 100) hiz = 100;
     if(hiz < -100) hiz = -100;

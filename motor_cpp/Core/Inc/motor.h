@@ -18,7 +18,7 @@ private:
 public:
 	Motor(TIM_HandleTypeDef* _htim, uint32_t _ileriKanal, uint32_t _geriKanal);
 
-	void Hiz(uint8_t hiz);
+	void Hiz(int hiz);
 
 	void hizPot(uint32_t adcDegeri);
 
